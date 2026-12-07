@@ -1,0 +1,15 @@
+{
+  "id": "stemir4k/avito-demand-catboost",
+  "title": "Avito Demand Prediction: CatBoost + text",
+  "code_file": "avito_catboost.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "avito-demand-prediction"
+  ],
+  "kernel_sources": []
+}

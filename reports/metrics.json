@@ -1,0 +1,82 @@
+{
+  "dataset": "Avito Demand Prediction",
+  "sample_frac": 0.5,
+  "rows": {
+    "sampled_raw": 751712,
+    "after_date_filter": 751653,
+    "train": 532394,
+    "val": 105423,
+    "test": 113836
+  },
+  "split": {
+    "rows": {
+      "train": 532394,
+      "val": 105423,
+      "test": 113836
+    },
+    "date_range": {
+      "train": [
+        "2017-03-15",
+        "2017-03-24"
+      ],
+      "val": [
+        "2017-03-25",
+        "2017-03-26"
+      ],
+      "test": [
+        "2017-03-27",
+        "2017-03-28"
+      ]
+    },
+    "target_mean": {
+      "train": 0.139,
+      "val": 0.1401,
+      "test": 0.1372
+    },
+    "high_demand_rate": {
+      "train": 0.1207,
+      "val": 0.125,
+      "test": 0.1174
+    }
+  },
+  "baseline": {
+    "rmse": 0.25727024039327673,
+    "mae": 0.188039475916114,
+    "r2": -4.996435084247963e-05,
+    "roc_auc_high": 0.5,
+    "pr_auc_high": 0.11743209529498577
+  },
+  "catboost_tabular": {
+    "rmse": 0.22321813967766718,
+    "mae": 0.1495216254834692,
+    "r2": 0.24716194711718265,
+    "roc_auc_high": 0.808531542161261,
+    "pr_auc_high": 0.4025801961166496
+  },
+  "catboost_text": {
+    "rmse": 0.22320755294114372,
+    "mae": 0.15008006129579723,
+    "r2": 0.24723335626986398,
+    "roc_auc_high": 0.8104338050407636,
+    "pr_auc_high": 0.40638589242687617
+  },
+  "text_gain_rmse": 1.0586736523460205e-05,
+  "text_gain_pct": 0.0047427760748959425,
+  "params": {
+    "task_type": "GPU",
+    "devices": "0",
+    "iterations": 2000,
+    "learning_rate": 0.05,
+    "depth": 6,
+    "l2_leaf_reg": 3.0,
+    "loss_function": "RMSE",
+    "eval_metric": "RMSE",
+    "random_seed": 42,
+    "thread_count": -1,
+    "max_ctr_complexity": 2,
+    "od_type": "Iter",
+    "od_wait": 100,
+    "verbose": 200
+  },
+  "catboost_version": "1.2.10"
+}

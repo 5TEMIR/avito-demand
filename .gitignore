@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.log
+
+# Data is downloaded / generated, never committed.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/*.db
+
+# Trained artifacts are reproduced in the notebook.
+models/*
+!models/.gitkeep
+
+# Raw artifacts downloaded from the Kaggle notebook run.
+avito_artifacts/
+
+# Generated reports: keep small results, ignore predictions and zips.
+reports/predictions.csv
+reports/*.zip
+reports/figures/*
+!reports/figures/*.png
+!reports/figures/.gitkeep
